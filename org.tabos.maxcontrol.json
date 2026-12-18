@@ -1,7 +1,7 @@
 {
     "app-id": "org.tabos.maxcontrol",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "maxcontrol",
     "finish-args": [
@@ -19,7 +19,6 @@
         "/share/vala"
     ],
     "modules": [
-        "shared-modules/libsoup/libsoup-2.4.json",
         {
             "name": "maxcontrol",
             "buildsystem": "meson",
@@ -27,12 +26,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/tabos/maxcontrol.git",
-                    "tag" : "v0.5.4",
-                    "commit" : "275a045b3e84a37000d789465faaa3e5eb989a88"
-                },
-                {
-                    "type": "patch",
-                    "path": "fix_appdata.patch"
+                    "tag" : "0.6.1",
+                    "commit" : "06c8566d7ab93d9a1d9393a44214fc579b1a7eba"
                 }
             ]
         }
