@@ -26,8 +26,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/tabos/maxcontrol.git",
-                    "tag" : "0.6.1",
-                    "commit" : "06c8566d7ab93d9a1d9393a44214fc579b1a7eba"
+                    "tag" : "0.6.2",
+                    "commit" : "e31fe1ecfd1f461bc958f9098fbac9eec6e46756"
                 }
             ]
         }
